@@ -1,0 +1,1 @@
+This project is to create a general interface for programming problems, and also to help me learn how to build Spring Boot applications. The documentation here is a random notes that I am taking down about Spring Boot.
