@@ -13,3 +13,5 @@ Referencing https://spring.io/blog/2013/12/19/serving-static-web-content-with-sp
 /public/
 
 I have chosen to use 'public' and hope that just giving a page HTML content is enough to get things going.  The end goal is to use a AJAX object to submit things to a RESTful interface on the server.
+
+The initial index.html page was based on HTML5 and largely borrowed content from https://www.sitepoint.com/a-basic-html5-template/
