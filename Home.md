@@ -21,3 +21,7 @@ The initial index.html page was based on HTML5 and largely borrowed content from
 The build system I am using is Gradle because MAVEN and others in general require too much testing.  I have build a few of these now, some that even work.  However have not really taken notes on any of them.  The one here is based upon the following: https://spring.io/guides/gs/actuator-service/
 
 This to note is that most of the spring boot stuff likes you to install the 'org.springframework.boot' plugin but to do that you need to use a build script that has to be at the top.  Groovy is something that is still a mystery to me so taking the advice of the reference literally.
+
+## Main Class
+
+Because a Spring Boot project does not use a Servlet Container to run the a WAR file, it needs a main class.  It is stand alone.  From memory it uses a Jetty Server which implements some TomCat libraries but I am not going to worry too much about what is happening beneath the hood, unless I need to0.
