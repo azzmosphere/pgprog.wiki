@@ -27,3 +27,7 @@ This to note is that most of the spring boot stuff likes you to install the 'org
 Because a Spring Boot project does not use a Servlet Container to run the a WAR file, it needs a main class.  It is stand alone.  From memory it uses a Jetty Server which implements some TomCat libraries but I am not going to worry too much about what is happening beneath the hood, unless I need too.
 
 For controllers and other components, the @ComponentScan must be used or they just won't appear in the application and nothing will run. Take a look at the Application class for example.
+
+## Views
+
+The views are written in HTML5, I am using the spec https://www.w3schools.com/html/html_form_elements.asp to write the HTML5. The views communicate back to the backend using Ajax.
