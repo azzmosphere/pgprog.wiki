@@ -31,3 +31,5 @@ For controllers and other components, the @ComponentScan must be used or they ju
 ## Views
 
 The views are written in HTML5, I am using the spec https://www.w3schools.com/html/html_form_elements.asp to write the HTML5. The views communicate back to the backend using Ajax.  The first Ajax example that I am using is from http://stackoverflow.com/questions/5289078/parse-json-from-jquery-ajax-success-data this is pretty simple stuff but should create a general idea of how the communication should work.
+
+The AJAX load() method is meant to import a external page. Using this in the main view.
