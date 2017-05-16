@@ -37,3 +37,21 @@ The AJAX load() method is meant to import a external page. Using this in the mai
 ## Challenge Sources
 
 Programming challenges to be solved are currently getting sourced from http://www.ideserve.co.in/learn/shortest-palindrome but more sources will be added.
+
+## Controllers
+
+Currently there is a base controller and each controller is a sub class of ControllerBase.  By doing this code grows as each new challenge is added that offers little value in actually solving the challenge. A better strategy is to have a generic controller that can configure the view depending on a request:
+
+
+`     @RequestMapping(value = "/challenges/{id}", method = RequestMethod.POST)`
+     `@PathVariable("id") long id) {`
+     `public @RequestBody HashMap process(
+     `   @RequestParam(value="inputJson"))
+
+The ID variable represents the challenge that is to be solved. A factory will be used to implement the actual challenge concrete class.
+
+The inputJson is converted to a HashMap that can be used to supply the challenge's 'putInput()' method. The controller can be ignorant to what the actual arguments in the JSON object are, hence encouraging loose coupling.
+
+reference: http://www.baeldung.com/spring-requestmapping
+
+A second controller should be introduced at some stage that will configure the views. This way the amount of HTML5 can be reduced.
