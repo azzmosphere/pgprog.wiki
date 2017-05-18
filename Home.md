@@ -38,6 +38,8 @@ CSS has been developed using SASS.  The reason for this is because it is easier 
 
 Reference: http://sass-lang.com/guide
 
+Most of the configuration has been stolen from https://github.com/fgiannesini/LibSassGradlePlugin I have added a couple of minor changes, to modify the build component.
+
 ## Challenge Sources
 
 Programming challenges to be solved are currently getting sourced from http://www.ideserve.co.in/learn/shortest-palindrome but more sources will be added.
