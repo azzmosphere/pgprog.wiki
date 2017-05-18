@@ -34,6 +34,10 @@ The views are written in HTML5, I am using the spec https://www.w3schools.com/ht
 
 The AJAX load() method is meant to import a external page. Using this in the main view.
 
+CSS has been developed using SASS.  The reason for this is because it is easier for larger website.  This is a small project but it does not hurt to learn a little bit of common technology.  
+
+Reference: http://sass-lang.com/guide
+
 ## Challenge Sources
 
 Programming challenges to be solved are currently getting sourced from http://www.ideserve.co.in/learn/shortest-palindrome but more sources will be added.
