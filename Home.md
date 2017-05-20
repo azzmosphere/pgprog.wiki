@@ -71,3 +71,7 @@ Each challenge is configured using the challenges.xml file which is pointed to b
 see reference: https://en.wikipedia.org/wiki/Java_Architecture_for_XML_Binding
 
 Practical reference: https://www.mkyong.com/java/jaxb-hello-world-example/
+
+Example of using JAXB for creating multiple objects in a array:
+
+http://stackoverflow.com/questions/13178824/unmarshal-xml-into-arrays
