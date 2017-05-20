@@ -69,3 +69,5 @@ Configuration is derived from two sources the __application.properties__ file th
 Each challenge is configured using the challenges.xml file which is pointed to by the applications.properties file.
 
 see reference: https://en.wikipedia.org/wiki/Java_Architecture_for_XML_Binding
+
+Practical reference: https://www.mkyong.com/java/jaxb-hello-world-example/
