@@ -67,3 +67,5 @@ A second controller should be introduced at some stage that will configure the v
 Configuration is derived from two sources the __application.properties__ file that is located in the __resources__/__properties__ directory.  This points to XML files that use JAXB, see reference: http://www.oracle.com/technetwork/articles/javase/index-140168.html#xmp1 
 
 Each challenge is configured using the challenges.xml file which is pointed to by the applications.properties file.
+
+see reference: https://en.wikipedia.org/wiki/Java_Architecture_for_XML_Binding
