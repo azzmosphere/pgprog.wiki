@@ -61,3 +61,9 @@ The inputJson is converted to a HashMap that can be used to supply the challenge
 reference: http://www.baeldung.com/spring-requestmapping
 
 A second controller should be introduced at some stage that will configure the views. This way the amount of HTML5 can be reduced.
+
+## Configuration
+
+Configuration is derived from two sources the __application.properties__ file that is located in the __resources__/__properties__ directory.  This points to XML files that use JABX, see reference: http://www.oracle.com/technetwork/articles/javase/index-140168.html#xmp1 
+
+Each challenge is configured using the challenges.xml file which is pointed to by the applications.properties file.
