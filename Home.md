@@ -78,3 +78,7 @@ http://stackoverflow.com/questions/13178824/unmarshal-xml-into-arrays
 
 This site can be used to convert XML into XSD files, very handy
 https://www.freeformatter.com/xsd-generator.html#ad-output
+
+Dynamically loading classes can be performed like follows:
+
+http://tutorials.jenkov.com/java-reflection/dynamic-class-loading-reloading.html
