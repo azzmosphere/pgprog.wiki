@@ -75,3 +75,6 @@ Practical reference: https://www.mkyong.com/java/jaxb-hello-world-example/
 Example of using JAXB for creating multiple objects in a array:
 
 http://stackoverflow.com/questions/13178824/unmarshal-xml-into-arrays
+
+This site can be used to convert XML into XSD files, very handy
+https://www.freeformatter.com/xsd-generator.html#ad-output
