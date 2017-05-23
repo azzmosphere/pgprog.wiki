@@ -40,6 +40,10 @@ Reference: http://sass-lang.com/guide
 
 Most of the configuration has been stolen from https://github.com/fgiannesini/LibSassGradlePlugin I have added a couple of minor changes, to modify the build component.
 
+To compile the CSS the following gradle command can be used:
+
+     gradle compileLibSass
+
 ## Challenge Sources
 
 Programming challenges to be solved are currently getting sourced from http://www.ideserve.co.in/learn/shortest-palindrome but more sources will be added.
