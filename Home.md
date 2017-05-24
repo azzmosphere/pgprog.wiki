@@ -44,6 +44,15 @@ To compile the CSS the following gradle command can be used:
 
      gradle compileLibSass
 
+To make life a little easier I am adding compass to the project. This should allow for better formatting of the index page. The reference is https://github.com/robfletcher/gradle-compass, to compile this use the following command
+
+     gradle compassCompile
+
+Other tasks are:
+* compassWatch
+* compassVersion
+* compassConfig
+
 ## Challenge Sources
 
 Programming challenges to be solved are currently getting sourced from http://www.ideserve.co.in/learn/shortest-palindrome but more sources will be added.
