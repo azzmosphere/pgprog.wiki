@@ -27,3 +27,39 @@ V = (3 + 1) * (3 + 1)
     3    7   11    15
     
     4    8   12    16
+
+This calculation is in the class: au.azzmosphere.pgprog.utilities.lists.ComputeNumNodes
+
+To populate the graph, the following formula seems to be on the right track:
+
+V[n].e1 = V[n + 1]
+V[n].e2 = V[n + 3]
+
+where e1 and e2 are the connecting edges to V[n].  The formula fails when we reach the end of each row, for example if we had a graph with the following:
+
+    0   1   2
+    3   4   5
+    6   7   8
+
+the correct output would be:
+
+    V[0] = V[1], V[3]
+    V[1] = V[2], V[4]
+    V[2] = V[5]
+    V[3] = V[4], V[6]
+    V[4] = V[5], V[7]
+    V[5] = V[8]
+    V[6] = V[7]
+    V[7] = V[8]
+    V[8]
+
+To correct this populating can use some sort of boundary check.  For a NxN graph, the amount of nodes per row would be N + 1.  Therefor we could state:
+
+    rsize = width + 1;
+    gheight = height + 1;
+    for (n = 0; n < rsize; n ++) {
+        if ((n + 1) < (n + rsize)) {
+            V[n].e1 = V[n + 1];
+        }
+        
+    }
