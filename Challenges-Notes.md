@@ -61,5 +61,24 @@ To correct this populating can use some sort of boundary check.  For a NxN graph
         if ((n + 1) < (n + rsize)) {
             V[n].e1 = V[n + 1];
         }
-        
+        // Compute which row 
+        if (((n + 3) / rsize) < gheight) {
+            V[n].e2 = V[n + 3];
+        }
     }
+
+walking through this algorithm using the examples above this results in:
+rsize   = 2 + 1 = 3
+gheight = 2 + 1 = 3
+...
+
+## Case 1  n = 0
+    if ((0 + 1) < (0 + 3))
+        V[0].e1 = V[1] 
+
+    if ((0 + 3) / 3) < 3)
+        V[0].e2 = V[3]
+
+## Case 2 n = 2
+    if ((2 + 1) < (2 + 3))
+        V[0].e1 = V[1] 
