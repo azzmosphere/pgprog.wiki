@@ -20,10 +20,6 @@ A grid of 3 * 3 would have the following
 
 V = (3 + 1) * (3 + 1)
 
-So vertices = 16.
-
-V = (3 + 1) * (3 + 1)
-
     1    5    9    13
     
     2    6   10    14
