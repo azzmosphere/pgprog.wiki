@@ -53,16 +53,17 @@ the correct output would be:
     V[7] = V[8]
     V[8]
 
-To correct this populating can use some sort of boundary check.  For a NxN graph, the amount of nodes per row would be N + 1.  Therefor we could state:
+To correct this populating can use some sort of boundary check.  For a NxN graph, the amount of nodes per row would be N + 1.  Therefore we could state:
 
     rsize = width + 1;
     gheight = height + 1;
     for (n = 0; n < rsize; n ++) {
-        if ((n + 1) < (n + rsize)) {
+        current_row = floor((n + 1) / rsize) + 1;
+        if ((n + 1) < (current_row * (rsize - 1))) {
             V[n].e1 = V[n + 1];
         }
         // Compute which row 
-        if (((n + 3) / rsize) < gheight) {
+        if (((n + rsize) / rsize) < gheight) {
             V[n].e2 = V[n + 3];
         }
     }
@@ -73,12 +74,27 @@ gheight = 2 + 1 = 3
 ...
 
 ## Case 1  n = 0
-    if ((0 + 1) < (0 + 3))
+    current_row = floor((0 + 1) / 3) + 1 = 1
+    if ((0 + 1) < (1 * 2)) 
         V[0].e1 = V[1] 
 
     if ((0 + 3) / 3) < 3)
         V[0].e2 = V[3]
 
 ## Case 2 n = 2
-    if ((2 + 1) < (2 + 3))
-        V[0].e1 = V[1] 
+    current_row = floor((0 + 1) / 3) + 1 = 1
+    if ((2 + 1) < (1 * (3 - 1)))
+    
+    if (((2 + 3) / 3) < 3)  
+    becomes: if (1 < 3)
+    V[0].e2 = V[5]
+
+## Case 3 n = 5
+    current_row = floor((5 + 1) / 3) + 1 = 2
+    if (6 < 4) 
+
+    if (((n + rsize) / rsize) < gheight) 
+    becomes:
+    if (((5 + 3) / 3) < 3)
+    if (8 / 3) < 3
+    V[5].e2 = V[5 + 3];
