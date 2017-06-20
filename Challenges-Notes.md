@@ -55,17 +55,22 @@ the correct output would be:
 
 To correct this populating can use some sort of boundary check.  For a NxN graph, the amount of nodes per row would be N + 1.  Therefore we could state:
 
-    rsize = width + 1;
-    gheight = height + 1;
-    for (n = 0; n < rsize; n ++) {
-        current_row = floor((n + 1) / rsize) + 1;
-        if ((n + 1) < (current_row * (rsize - 1))) {
-            V[n].e1 = V[n + 1];
+       if ((transversedPaths.size() > 1) && (transversedPaths.get(transversedPaths.size() - 1).getId() == startNode.getId())) {
+            return false;
         }
-        // Compute which row 
-        if (((n + rsize) / rsize) < gheight) {
-            V[n].e2 = V[n + 3];
+
+        transversedPaths.add(startNode);
+        if (checkNode(startNode, targetNode)) {
+            foundPaths.add(transversedPaths);
+            return true;
         }
+
+        for (Object e : startNode.allEdges()) {
+            Node n = (Node) e;
+            transverseMap(n, targetNode, foundPaths, cloneArray(transversedPaths));
+        }
+
+        return false;
     }
 
 walking through this algorithm using the examples above this results in:
@@ -98,3 +103,15 @@ gheight = 2 + 1 = 3
     if (((5 + 3) / 3) < 3)
     if (8 / 3) < 3
     V[5].e2 = V[5 + 3];
+
+# Current Challenge
+
+Currently when running the application I am getting a memory issue.  However after reviewing http://www.journaldev.com/4098/java-heap-space-vs-stack-memory and from advice given by Ali Ben Zarrouk through Slack. It appears that I have to identify what type of memory problem it is.  Is it a heap error or a stack error.  According to the way to determine this is:
+
+" When stack memory is full, Java runtime throws java.lang.StackOverFlowError whereas if heap memory is full, it throws java.lang.OutOfMemoryError: Java Heap Space error."
+
+After using JProfiler to profile the application I found that ArrayList was greedy with memory so I have made some efforts to use something less intense, such as LinkedList.  My interpretation of the difference between the two memory types is as follows:
+
+** _Heap_ _Memory_ is used to store objects, as soon as a object is created it is placed into heap memory and only removed from it by the JVM garbage collector.
+
+** _Stack_ _Memory_ is used with in a code block, for primitives and is destroyed once the code block has completed execution.
