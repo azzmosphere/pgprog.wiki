@@ -115,3 +115,8 @@ After using JProfiler to profile the application I found that ArrayList was gree
 ** _Heap_ _Memory_ is used to store objects, as soon as a object is created it is placed into heap memory and only removed from it by the JVM garbage collector.
 
 ** _Stack_ _Memory_ is used with in a code block, for primitives and is destroyed once the code block has completed execution.
+
+The error that is getting generated is:
+> org.springframework.web.util.NestedServletException: Handler dispatch failed; nested exception is java.lang.OutOfMemoryError: GC overhead limit exceeded
+
+this suggests strongly that the problem is related to too many objects in memory.  The recursive algorithm will need to use primitives.
