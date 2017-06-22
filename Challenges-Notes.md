@@ -120,3 +120,9 @@ The error that is getting generated is:
 > org.springframework.web.util.NestedServletException: Handler dispatch failed; nested exception is java.lang.OutOfMemoryError: GC overhead limit exceeded
 
 this suggests strongly that the problem is related to too many objects in memory.  The recursive algorithm will need to use primitives.
+
+After re-coding the transverser algorithm to use generic array primitives, which should be on the stack.  I am receiving the same error message and JProfiler is showing that my array of Node is becoming very greedy.  The following article has been suggested to me to hopfully offer some more insights into the problem
+
+https://dzone.com/articles/jvm-architecture-explained
+
+However my gut feeling is that if I remove the recursive nature of the algorithm and stick to one object it will reduce alot of space.
