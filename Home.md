@@ -75,6 +75,17 @@ reference: http://www.baeldung.com/spring-requestmapping
 
 A second controller should be introduced at some stage that will configure the views. This way the amount of HTML5 can be reduced.
 
+## JVM Configuration
+
+The bigger maths problems are causing the JVM to have a heart attack when it comes to memory.  It may be necessary to allow more memory.  Because I have all ready forgotten this, the reference is http://www.journaldev.com/4098/java-heap-space-vs-stack-memory
+
+Stack memory can be increased in InteliJ by providing the following options:
+
+    -Xms<size>
+
+heap memory is configured using
+    -Xmx<size>
+
 ## Configuration
 
 Configuration is derived from two sources the __application.properties__ file that is located in the __resources__/__properties__ directory.  This points to XML files that use JAXB, see reference: http://www.oracle.com/technetwork/articles/javase/index-140168.html#xmp1 
