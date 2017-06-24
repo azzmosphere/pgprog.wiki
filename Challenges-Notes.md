@@ -126,3 +126,30 @@ After re-coding the transverser algorithm to use generic array primitives, which
 https://dzone.com/articles/jvm-architecture-explained
 
 However my gut feeling is that if I remove the recursive nature of the algorithm and stick to one object it will reduce alot of space.
+
+What I should of done at the start is a little more research into the actual problem.  Found this great resource http://www.robertdickau.com/lattices.html 
+
+The rule that simplifies things a lot is that we can draw an imaginary line through the center of the paths then double it.  
+
+So we start with a graph
+
+    0   1   2
+    3   4   5
+    6   7   8
+
+and turn into a diamond.
+
+            0
+         3     1
+      6     4      2
+         7     5
+            8
+
+the imaginary line is drawn between, 6->4->2.  So now the graph becomes
+
+           0
+         3     1
+      6     4     2
+
+the total number of vertices is 6. Which means there are still a total number of 6 paths transversed.  When this scales up it should be much more efficient.
+ 
