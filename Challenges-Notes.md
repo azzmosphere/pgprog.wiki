@@ -151,5 +151,32 @@ the imaginary line is drawn between, 6->4->2.  So now the graph becomes
          3     1
       6     4     2
 
-the total number of vertices is 6. Which means there are still a total number of 6 paths transversed.  When this scales up it should be much more efficient.
- 
+the total number of vertices is 6. Which means there are still a total number of 6 paths transversed.  When this scales up it should be much more efficient.  Thus grid of 2x2 can be defined as binomial(a, b)
+
+reference http://mathworld.wolfram.com/LatticePath.html
+
+3 x 3  = 9
+
+So a grid of 3x3 has 15 nodes.
+
+    0   1   2   3
+    4   5   6   7
+    8   9   10  11
+    12  13  14  15
+
+or
+                 0
+              4     1
+           8     5     2
+       12     9     6     3
+          13     10     7
+             14      11
+                 15
+
+becomes
+                 0
+              4     1
+           8     5     2
+       12     9     6     3
+
+        
