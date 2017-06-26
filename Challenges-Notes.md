@@ -1,6 +1,17 @@
 # Challenges
 
 ## Lattice Paths
+After doing a fair bit of research on this problem, I went for a purely mathematical solution, rather than using a recursive algorithm. The solution itself will only tell you how many paths there are.  It will not be a able to transverse the paths.
+
+As stated beneath, the problem can be re-arranged in a triangle, what is interesting is that pascal's triangle can be used to solve the problem:
+
+https://en.wikipedia.org/wiki/Pascal%27s_triangle
+
+One this was realized then I started looking at binomial coefficients to solve the problem.  http://mathworld.wolfram.com/BinomialCoefficient.html
+
+The easiest one I could find to code was the factorial solution.  So that is what I did.  It worked surprisingly fast. 
+
+
 
 The problem definition speaks of a matrix that is a 2x2 grid.  It uses the following [visual graph](https://projecteuler.net/project/images/p015.gif) to define this.  If we use the definition defined by [Maths Is Fun](https://www.mathsisfun.com/quadrilaterals.html) this graph can be considered a complete planner graph that where each region is a closed quadrilateral shape.  Because each region is a quadrilateral the assumption can be made that each region is constructed of four nodes, that can be shared with other regions (it is a closed shape). Therefore if the grid size is 2x2=4 the amount of nodes used to construct the graph is 9.  
 
